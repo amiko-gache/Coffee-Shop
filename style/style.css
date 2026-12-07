@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap');
+
+header {
+  background-color: #412716;
+  color: white;
+  padding: 24px;
+}
+
+.logo {
+  display: flex;
+  gap: 12px;
+  font-size: 60px;
+  animation: 4s infinite; 
+  font-family: "Pinyon Script", cursive;
+}
+
+@keyframes logo {
+  0% {
+    transform: rotate(0);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
