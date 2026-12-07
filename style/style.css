@@ -1,19 +1,108 @@
-@import url('https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap");
 
+/*header */
 header {
   background-color: #412716;
-  color: white;
   padding: 24px;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  z-index: 100;
+  top: 0;
+  left: 0;
+  right: 0;
 }
-
 .logo {
   display: flex;
   gap: 12px;
-  font-size: 60px;
-  animation: 4s infinite; 
+  font-size: 24px;
   font-family: "Pinyon Script", cursive;
 }
+.logo-cup {
+  animation: logo 4s infinite;
+}
+nav {
+  gap: 20px;
+  display: flex;
+  align-items: center;
+}
+nav a {
+  color: #fff;
+  font-size: 22px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s ease-in;
+}
 
+nav a:hover {
+  color: #faebd7;
+}
+/*hero-section */
+.hero-section {
+  height: 100vh;
+  width: 100%;
+  background-image: url(../images/coffee-image.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  position: relative;
+}
+.hero-content {
+  background-color: #412716;
+  max-width: 800px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  color: #fff;
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 36px;
+  box-shadow:
+    rgba(0, 0, 0, 0.25) 0px 54px 55px,
+    rgba(0, 0, 0, 0.12) 0px -12px 30px,
+    rgba(0, 0, 0, 0.12) 0px 4px 6px,
+    rgba(0, 0, 0, 0.17) 0px 12px 13px,
+    rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+.subtitle {
+  font-size: 24px;
+  font-weight: 600;
+  font-style: italic;
+}
+h1 {
+  font-size: 48px;
+  font-weight: 600;
+  font-family: "Pinyon Script", cursive;
+}
+.hero-text {
+  font-size: 20px;
+  line-height: 1.5;
+  text-align: center;
+}
+.hero-btn {
+  background-color: #fff;
+  padding: 12px 18px;
+  border-radius: 5px;
+  text-decoration: none;
+  color: #412716;
+  font-weight: 600;
+  transition: 0.3s ease-in;
+}
+.hero-btn:hover {
+  transform: scale(1.05);
+}
+footer {
+  background-color: #412716;
+  padding: 24px;
+  color: #fff;
+}
+/*keyframes */
 @keyframes logo {
   0% {
     transform: rotate(0);
